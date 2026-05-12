@@ -1,0 +1,16 @@
+{
+  "keywords": "junior ai engineer",
+  "location": "Canada",
+  "posted_within_days": 7,
+  "experience_levels": [
+    "entry_level",
+    "associate"
+  ],
+  "sort_by": "date",
+  "easy_apply_only": false,
+  "max_pages": 20,
+  "session_name": "linkedin",
+  "output_prefix": "linkedin_jobs_junior_ai_engineer_canada_last7days",
+  "search_url_override": "",
+  "raw_query_params": {}
+}

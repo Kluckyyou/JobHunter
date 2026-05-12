@@ -1,0 +1,5 @@
+interface:
+  display_name: "Job Apply"
+  short_description: "Apply to LinkedIn and ATS job postings with local profile data"
+  default_prompt: "Use $job-apply to apply to the target job postings in this repo."
+
