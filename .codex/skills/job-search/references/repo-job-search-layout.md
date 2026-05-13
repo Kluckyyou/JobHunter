@@ -8,6 +8,10 @@
   - Exported job lists for downstream review or application.
 - `job_search/exports/*.json`
   - Structured export payloads with metadata such as page counts and scrape timestamps.
+- `job_search/shortlists/*.csv`
+  - Private ranked job shortlists derived from exports and local profile files.
+- `job_search/shortlists/*.json`
+  - Structured shortlist payloads with score breakdowns, matched terms, reasons, and concerns.
 
 ## Script Entry Points
 
@@ -17,6 +21,10 @@
   - Lower-level export entry point when a direct LinkedIn search URL is already known.
 - `scripts/linkedin_scrape_jobs.js`
   - Browser-side scraper used by the PowerShell entry points.
+- `scripts/shortlist_jobs_from_preferences.ps1`
+  - Main shortlist entry point. Read preferences, choose the matching export file, and write ranked CSV/JSON shortlists into `job_search/shortlists/`.
+- `scripts/shortlist_jobs.js`
+  - Node scoring engine used by the shortlist PowerShell entry point.
 
 ## Current Preference Fields
 
