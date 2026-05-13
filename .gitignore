@@ -8,6 +8,8 @@ tmp/
 application_profile/
 profiles/
 job_search/exports/
+job_search/shortlists/*
+!job_search/shortlists/.gitkeep
 
 job_applications/run_logs/
 job_applications/cover_letters/*

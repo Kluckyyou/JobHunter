@@ -1,5 +1,4 @@
 interface:
   display_name: "Job Search"
-  short_description: "Refresh LinkedIn search results and manage saved search records"
-  default_prompt: "Use $job-search to update the LinkedIn job search records in this repo."
-
+  short_description: "Refresh LinkedIn search results and shortlist jobs against the local profile"
+  default_prompt: "Use $job-search to update the LinkedIn job search records and shortlist the strongest matches in this repo."
